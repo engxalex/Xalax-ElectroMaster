@@ -3,7 +3,7 @@ name: Build ELECTRO MASTER APK
 on:
   workflow_dispatch:
   push:
-    branches: [ "main" ]
+    branches: [ "mobile-build-fix" ]
 
 jobs:
   build:
@@ -40,3 +40,12 @@ jobs:
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 14
+
+0
+0
+
+0
+0
+
+0
+
